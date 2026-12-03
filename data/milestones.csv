@@ -1,0 +1,23 @@
+date,part_of_the_work,milestone,title,text
+February 2026,Author apps (DreamEngine),yes,It starts with a book publisher,"I start using Claude to help run DreamEngine Publishing: editing, PDF and EPUB creation, and promoting authors and books. Doing that, I realise Claude could turn what I am building into an app that authors could use to finish and market their books."
+2026-05-10,Author apps (DreamEngine),yes,The first app: AICK for Authors,Built with Claude before I had ever used GitHub. Every app since started from it.
+2026-05-30,Solopreneur apps,no,I discover GitHub,"The first commit. From here every change is recorded, starting with AICK for Solopreneurs."
+2026-06-05,Author apps (DreamEngine),no,Authors and the Post Writing Engine go into GitHub,"AI Content Kit for Authors, and an engine that writes social posts from the kit."
+June to October 2026,Author apps (DreamEngine),no,"Free to authors, for feedback","I give AICK for Authors to authors free and onboard them myself, then use what they tell me to improve it."
+July 2026,Author apps (DreamEngine),no,Building Authors by hand,"Version after version, each change made twice: once in the download app and once on the web."
+2026-07-18,The Assembler and build tools,yes,The Assembler is born,"Built in four phases over two days. It takes the app apart into shared engine, features and niche parts, and puts it back together byte for byte. Authors 32.14.0 is the first app it writes."
+2026-07-19,Solopreneur apps,yes,The first app minted by the Assembler,"AICK for Actors, built in one day. Authors had taken ten weeks."
+August 2026,"Websites, pages and skills",no,August: a rest,No code that month.
+2026-09-20,The Assembler and build tools,no,"Buy it, then build it","Version 3.0.0: preview the app free, buy through Stripe, then build your own kit."
+2026-09-25,Solopreneur apps,yes,Actors goes live,The first app on sale with a real payment link.
+2026-10-07,The Post Writing Engines,no,The engine joins the machine,"The first Post Writing Engine built by the Assembler, bundled into the kits."
+2026-10-11,Author apps (DreamEngine),yes,Authors goes live,AI Content Kit for Authors on sale at DreamEngine Publishing.
+2026-10-19,Solopreneur apps,yes,DJs: a new niche from scratch in a day,"The first app started from nothing but a spec, released the same day. The beta builds are retired."
+2026-10-26,Solopreneur apps,yes,Six apps in one day,"Bands, Models, Influencers, YouTubers, Podcasters and Yoga Teachers, built from shared modules."
+2026-10-27,"Websites, pages and skills",no,A system for the sales pages,"Every sales page built from data files, so a change is made once and reaches every page."
+2026-11-04,Author apps (DreamEngine),no,Non-Fiction Authors,The second DreamEngine app goes live.
+2026-11-15,Collector apps,yes,A new family: six Collector apps in a day,"Car, Coin, Watch, Vinyl, Book and Comic Collectors."
+2026-11-24,Solopreneur apps,yes,The first sale,A DJ buys AICK for DJs.
+2026-12-01,Collector apps,yes,Release 1: 22 apps live,"Six more Collector apps: Trading Card, Sports Memorabilia, Sneaker, Toy, Brick and Stamp."
+2026-12-02,The Post Writing Engines,no,Release 2: an engine for Collectors,"A third Post Writing Engine, made for collectors, and What's new in every app."
+2026-12-03,The Assembler and build tools,yes,Release 3 and 225 green checks,"Stable buy links, easier-to-read colours and a licence in every app. All 225 checks passed before it went live."
