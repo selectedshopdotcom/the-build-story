@@ -102,7 +102,7 @@ The lesson I would pass on: once something works, stop and build the machine tha
 
 More apps are on the way. **Follow [@selectedshopdotcom](https://github.com/selectedshopdotcom)** to watch this story grow; I update the numbers as I keep building.
 
-[See the 22 apps](https://ai-content-kit.selectedshop.com/) · [selectedshop.com](https://selectedshop.com/)
+[See the 22 apps](https://selectedshop.com/)
 
 ## About the data
 
